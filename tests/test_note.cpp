@@ -1,5 +1,6 @@
 #include <gtest/gtest.h>
-#include "../src/Note.h"  // risali alla cartella src per includere Note.h
+#include "../src/Note.h" // risali alla cartella src per includere Note.h
+#include "../src/Collection.h"
 
 // Test 1: titolo e testo vengono memorizzati correttamente
 TEST(NoteTest, TitleAndTextAreStored) {
@@ -24,3 +25,7 @@ TEST(NoteTest, UnlockAllowsModification) {
     n.setText("World"); // ora la modifica è permessa
     EXPECT_EQ(n.getText(), "World");
 }
+
+
+
+

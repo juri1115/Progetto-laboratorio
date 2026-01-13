@@ -5,4 +5,4 @@
 # This file includes the relevant testing commands required for 
 # testing this directory and lists subdirectories to be tested as well.
 add_test([=[NoteTest]=] "/home/juri/Desktop/Progetto_programmazione_definitivo/cmake-build-debug/runTests")
-set_tests_properties([=[NoteTest]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/juri/Desktop/Progetto_programmazione_definitivo/CMakeLists.txt;19;add_test;/home/juri/Desktop/Progetto_programmazione_definitivo/CMakeLists.txt;0;")
+set_tests_properties([=[NoteTest]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/juri/Desktop/Progetto_programmazione_definitivo/CMakeLists.txt;22;add_test;/home/juri/Desktop/Progetto_programmazione_definitivo/CMakeLists.txt;0;")
