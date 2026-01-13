@@ -1,0 +1,5 @@
+/home/juri/Desktop/Progetto_programmazione_definitivo/cmake-build-debug/CMakeFiles/progetto_programmazione_definitivo.dir
+/home/juri/Desktop/Progetto_programmazione_definitivo/cmake-build-debug/CMakeFiles/runTests.dir
+/home/juri/Desktop/Progetto_programmazione_definitivo/cmake-build-debug/CMakeFiles/test.dir
+/home/juri/Desktop/Progetto_programmazione_definitivo/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/juri/Desktop/Progetto_programmazione_definitivo/cmake-build-debug/CMakeFiles/rebuild_cache.dir

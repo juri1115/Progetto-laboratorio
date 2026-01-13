@@ -1,0 +1,9 @@
+# ninja log v6
+1	1114	1768320655195358825	CMakeFiles/progetto_programmazione_definitivo.dir/tests/test_note.cpp.o	3590b2f67dfb0a21
+1	327	1768320655195358825	CMakeFiles/progetto_programmazione_definitivo.dir/main.cpp.o	ce75a8cd5675b87f
+1	267	1768320655195358825	CMakeFiles/progetto_programmazione_definitivo.dir/src/Note.cpp.o	bbeb00af38f0643e
+1	32	1768321045409671239	build.ninja	395e6282a087c76c
+2	98	1768321047492660331	progetto_programmazione_definitivo	20037b00d48b2d9b
+1	271	1768321106889360542	CMakeFiles/runTests.dir/src/Note.cpp.o	9727123d070a2bc
+0	1308	1768321106888360547	CMakeFiles/runTests.dir/tests/test_note.cpp.o	7cbdc4b6ffddc7a0
+1310	1434	1768321108198354170	runTests	ad3e8d92b7f4f012
