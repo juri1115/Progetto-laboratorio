@@ -6,7 +6,9 @@ set(CMAKE_CXX_STANDARD 20)
 # --- Eseguibile principale ---
 add_executable(progetto_programmazione_definitivo main.cpp src/Note.cpp
         src/Collection.h
-        src/Collection.cpp)
+        src/Collection.cpp
+        src/ImportantCollection.h
+        src/ImportantCollection.cpp)
 
 # --- GoogleTest ---
 enable_testing()

@@ -70,6 +70,13 @@ build CMakeFiles/progetto_programmazione_definitivo.dir/src/Collection.cpp.o: CX
   OBJECT_DIR = CMakeFiles/progetto_programmazione_definitivo.dir
   OBJECT_FILE_DIR = CMakeFiles/progetto_programmazione_definitivo.dir/src
 
+build CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollection.cpp.o: CXX_COMPILER__progetto_programmazione_definitivo_unscanned_Debug /home/juri/Desktop/Progetto_programmazione_definitivo/src/ImportantCollection.cpp || cmake_object_order_depends_target_progetto_programmazione_definitivo
+  DEP_FILE = CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollection.cpp.o.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -I/home/juri/Desktop/Progetto_programmazione_definitivo/src
+  OBJECT_DIR = CMakeFiles/progetto_programmazione_definitivo.dir
+  OBJECT_FILE_DIR = CMakeFiles/progetto_programmazione_definitivo.dir/src
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target progetto_programmazione_definitivo
@@ -78,7 +85,7 @@ build CMakeFiles/progetto_programmazione_definitivo.dir/src/Collection.cpp.o: CX
 #############################################
 # Link the executable progetto_programmazione_definitivo
 
-build progetto_programmazione_definitivo: CXX_EXECUTABLE_LINKER__progetto_programmazione_definitivo_Debug CMakeFiles/progetto_programmazione_definitivo.dir/main.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/Note.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/Collection.cpp.o
+build progetto_programmazione_definitivo: CXX_EXECUTABLE_LINKER__progetto_programmazione_definitivo_Debug CMakeFiles/progetto_programmazione_definitivo.dir/main.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/Note.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/Collection.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollection.cpp.o
   FLAGS = -g
   OBJECT_DIR = CMakeFiles/progetto_programmazione_definitivo.dir
   POST_BUILD = :

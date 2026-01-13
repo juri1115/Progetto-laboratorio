@@ -8,6 +8,7 @@ private:
     std::string title;
     std::string text;
     bool locked;
+    bool important;
 
 public:
 
@@ -24,6 +25,9 @@ public:
     void lock();
     void unlock();
     bool isLocked() const;
+
+    void setImportant(bool imp);
+    bool isImportant() const;
 };
 
 #endif // NOTE_H

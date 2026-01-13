@@ -2,7 +2,7 @@
 
 
 Note::Note(const std::string& t, const std::string& txt)
-    : title(t), text(txt), locked(false) {}
+    : title(t), text(txt), locked(false), important(false) {}
 
 
 std::string Note::getTitle() const {
@@ -31,4 +31,13 @@ void Note::unlock() {
 
 bool Note::isLocked() const {
     return locked;
+}
+
+void Note::setImportant(bool imp) {
+    important = imp;
+}
+
+
+bool Note::isImportant() const {
+    return important;
 }
