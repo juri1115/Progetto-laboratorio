@@ -16,6 +16,8 @@ public:
     void removeNote(Note* n);
     size_t getNoteCount() const;
     void printNotes() const;
+
+    const std::vector<Note*>& getNotes () const ;
 };
 
 #endif // IMPORTANTCOLLECTION_H

@@ -77,6 +77,13 @@ build CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollection.
   OBJECT_DIR = CMakeFiles/progetto_programmazione_definitivo.dir
   OBJECT_FILE_DIR = CMakeFiles/progetto_programmazione_definitivo.dir/src
 
+build CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollectionObserver.cpp.o: CXX_COMPILER__progetto_programmazione_definitivo_unscanned_Debug /home/juri/Desktop/Progetto_programmazione_definitivo/src/ImportantCollectionObserver.cpp || cmake_object_order_depends_target_progetto_programmazione_definitivo
+  DEP_FILE = CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollectionObserver.cpp.o.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -I/home/juri/Desktop/Progetto_programmazione_definitivo/src
+  OBJECT_DIR = CMakeFiles/progetto_programmazione_definitivo.dir
+  OBJECT_FILE_DIR = CMakeFiles/progetto_programmazione_definitivo.dir/src
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target progetto_programmazione_definitivo
@@ -85,7 +92,7 @@ build CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollection.
 #############################################
 # Link the executable progetto_programmazione_definitivo
 
-build progetto_programmazione_definitivo: CXX_EXECUTABLE_LINKER__progetto_programmazione_definitivo_Debug CMakeFiles/progetto_programmazione_definitivo.dir/main.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/Note.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/Collection.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollection.cpp.o
+build progetto_programmazione_definitivo: CXX_EXECUTABLE_LINKER__progetto_programmazione_definitivo_Debug CMakeFiles/progetto_programmazione_definitivo.dir/main.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/Note.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/Collection.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollection.cpp.o CMakeFiles/progetto_programmazione_definitivo.dir/src/ImportantCollectionObserver.cpp.o
   FLAGS = -g
   OBJECT_DIR = CMakeFiles/progetto_programmazione_definitivo.dir
   POST_BUILD = :
@@ -116,6 +123,13 @@ build CMakeFiles/runTests.dir/tests/test_collection.cpp.o: CXX_COMPILER__runTest
   OBJECT_DIR = CMakeFiles/runTests.dir
   OBJECT_FILE_DIR = CMakeFiles/runTests.dir/tests
 
+build CMakeFiles/runTests.dir/tests/test_collection_observer.cpp.o: CXX_COMPILER__runTests_unscanned_Debug /home/juri/Desktop/Progetto_programmazione_definitivo/tests/test_collection_observer.cpp || cmake_object_order_depends_target_runTests
+  DEP_FILE = CMakeFiles/runTests.dir/tests/test_collection_observer.cpp.o.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always -DGTEST_HAS_PTHREAD=1
+  INCLUDES = -I/home/juri/Desktop/Progetto_programmazione_definitivo/src
+  OBJECT_DIR = CMakeFiles/runTests.dir
+  OBJECT_FILE_DIR = CMakeFiles/runTests.dir/tests
+
 build CMakeFiles/runTests.dir/src/Note.cpp.o: CXX_COMPILER__runTests_unscanned_Debug /home/juri/Desktop/Progetto_programmazione_definitivo/src/Note.cpp || cmake_object_order_depends_target_runTests
   DEP_FILE = CMakeFiles/runTests.dir/src/Note.cpp.o.d
   FLAGS = -g -std=gnu++20 -fdiagnostics-color=always -DGTEST_HAS_PTHREAD=1
@@ -130,6 +144,20 @@ build CMakeFiles/runTests.dir/src/Collection.cpp.o: CXX_COMPILER__runTests_unsca
   OBJECT_DIR = CMakeFiles/runTests.dir
   OBJECT_FILE_DIR = CMakeFiles/runTests.dir/src
 
+build CMakeFiles/runTests.dir/src/ImportantCollection.cpp.o: CXX_COMPILER__runTests_unscanned_Debug /home/juri/Desktop/Progetto_programmazione_definitivo/src/ImportantCollection.cpp || cmake_object_order_depends_target_runTests
+  DEP_FILE = CMakeFiles/runTests.dir/src/ImportantCollection.cpp.o.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always -DGTEST_HAS_PTHREAD=1
+  INCLUDES = -I/home/juri/Desktop/Progetto_programmazione_definitivo/src
+  OBJECT_DIR = CMakeFiles/runTests.dir
+  OBJECT_FILE_DIR = CMakeFiles/runTests.dir/src
+
+build CMakeFiles/runTests.dir/src/ImportantCollectionObserver.cpp.o: CXX_COMPILER__runTests_unscanned_Debug /home/juri/Desktop/Progetto_programmazione_definitivo/src/ImportantCollectionObserver.cpp || cmake_object_order_depends_target_runTests
+  DEP_FILE = CMakeFiles/runTests.dir/src/ImportantCollectionObserver.cpp.o.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always -DGTEST_HAS_PTHREAD=1
+  INCLUDES = -I/home/juri/Desktop/Progetto_programmazione_definitivo/src
+  OBJECT_DIR = CMakeFiles/runTests.dir
+  OBJECT_FILE_DIR = CMakeFiles/runTests.dir/src
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target runTests
@@ -138,7 +166,7 @@ build CMakeFiles/runTests.dir/src/Collection.cpp.o: CXX_COMPILER__runTests_unsca
 #############################################
 # Link the executable runTests
 
-build runTests: CXX_EXECUTABLE_LINKER__runTests_Debug CMakeFiles/runTests.dir/tests/test_note.cpp.o CMakeFiles/runTests.dir/tests/test_collection.cpp.o CMakeFiles/runTests.dir/src/Note.cpp.o CMakeFiles/runTests.dir/src/Collection.cpp.o | /usr/lib/x86_64-linux-gnu/libgtest_main.a /usr/lib/x86_64-linux-gnu/libgtest.a
+build runTests: CXX_EXECUTABLE_LINKER__runTests_Debug CMakeFiles/runTests.dir/tests/test_note.cpp.o CMakeFiles/runTests.dir/tests/test_collection.cpp.o CMakeFiles/runTests.dir/tests/test_collection_observer.cpp.o CMakeFiles/runTests.dir/src/Note.cpp.o CMakeFiles/runTests.dir/src/Collection.cpp.o CMakeFiles/runTests.dir/src/ImportantCollection.cpp.o CMakeFiles/runTests.dir/src/ImportantCollectionObserver.cpp.o | /usr/lib/x86_64-linux-gnu/libgtest_main.a /usr/lib/x86_64-linux-gnu/libgtest.a
   FLAGS = -g
   LINK_LIBRARIES = -lpthread  /usr/lib/x86_64-linux-gnu/libgtest_main.a  /usr/lib/x86_64-linux-gnu/libgtest.a
   OBJECT_DIR = CMakeFiles/runTests.dir

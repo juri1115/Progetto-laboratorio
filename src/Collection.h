@@ -4,8 +4,9 @@
 #include <string>
 #include <vector>
 #include "Note.h"
+#include "Subject.h"
 
-class Collection {
+class Collection : public Subject{
 private:
     std::string name;
     std::vector<Note*> notes;
@@ -18,6 +19,9 @@ public:
     void removeNote(Note* n);
     size_t getNoteCount() const;
     void printNotes() const;
+
+    const std::vector<Note*>& getNotes () const ;
+
 };
 
 #endif // COLLECTION_H

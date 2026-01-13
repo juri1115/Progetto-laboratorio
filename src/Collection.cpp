@@ -12,12 +12,14 @@ void Collection::addNote(Note* n) {
     notes.push_back(n);
     std::cout << "Nota aggiunta a " << name
               << ". Totale note: " << notes.size() << "\n";
+    notify();
 }
 
 void Collection::removeNote(Note* n) {
     notes.erase(std::remove(notes.begin(), notes.end(), n), notes.end());
     std::cout << "Nota rimossa da " << name
               << ". Totale note: " << notes.size() << "\n";
+    notify();
 }
 
 size_t Collection::getNoteCount() const {
@@ -29,4 +31,8 @@ void Collection::printNotes() const {
     for (auto n : notes) {
         std::cout << " - " << n->getTitle() << "\n";
     }
+}
+
+const std::vector<Note*>& Collection::getNotes() const {
+    return notes;
 }
