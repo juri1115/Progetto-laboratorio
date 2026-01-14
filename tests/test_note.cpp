@@ -6,7 +6,7 @@
 TEST(NoteTest, SetTitleAndText) {
     Note n("C++",  "STL");
     EXPECT_EQ(n.getTitle(), "C++");
-    EXPECT_EQ(n.getText(), "Studio STL");
+    EXPECT_EQ(n.getText(), "STL");
 }
 
 

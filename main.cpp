@@ -8,7 +8,6 @@ int main() {
 
     ImportantCollection important;
 
-
     Collection universita("Università");
     Collection lavoro("Lavoro");
     Collection palestra("Palestra");
@@ -44,15 +43,34 @@ int main() {
     palestra.setNoteImportant(&p2, true);
 
 
+
+
     std::cout << "\n--- NOTE IMPORTANTI ---\n";
     important.printNotes();
+    std::cout << "Totale note importanti: " << important.getNoteCount() << "\n";
 
 
-    std::cout << "\nTolgo 'Meeting' dalle importanti\n";
+    std::cout << "\nRimuovo'Meeting' dalle importanti\n";
     lavoro.setNoteImportant(&l1, false);
 
     std::cout << "\n--- NOTE IMPORTANTI AGGIORNATE ---\n";
     important.printNotes();
+    std::cout << "Totale note importanti: " << important.getNoteCount() << "\n";
+
+
+    std::cout << "\nRimuovo 'Programmazione' dalle importanti\n";
+    universita.setNoteImportant(&u2, false);
+
+    std::cout << "\n--- NOTE IMPORTANTI FINALI ---\n";
+    important.printNotes();
+    std::cout << "Totale note importanti: " << important.getNoteCount() << "\n";
+
+    // --- STAMPA FINALE NUMERO NOTE ---
+    std::cout << "\nNumero note finale per collection:\n";
+    std::cout << universita.getName() << ": " << universita.getNoteCount() << "\n";
+    std::cout << lavoro.getName() << ": " << lavoro.getNoteCount() << "\n";
+    std::cout << palestra.getName() << ": " << palestra.getNoteCount() << "\n";
+    std::cout << "Totale note importanti: " << important.getNoteCount() << "\n";
 
     return 0;
 }
