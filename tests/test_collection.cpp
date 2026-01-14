@@ -7,14 +7,14 @@ TEST(CollectionTest, AddRemoveNotes) {
 
     Collection c("TestCollection");
 
-    // Aggiungo note
+
     c.addNote(&n1);
     EXPECT_EQ(c.getNoteCount(), 1);
 
     c.addNote(&n2);
     EXPECT_EQ(c.getNoteCount(), 2);
 
-    // Rimuovo note
+
     c.removeNote(&n1);
     EXPECT_EQ(c.getNoteCount(), 1);
 

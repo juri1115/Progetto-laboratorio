@@ -3,7 +3,7 @@ project(progetto_programmazione_definitivo)
 
 set(CMAKE_CXX_STANDARD 20)
 
-# --- Eseguibile principale ---
+
 add_executable(progetto_programmazione_definitivo main.cpp src/Note.cpp
         src/Collection.h
         src/Collection.cpp
@@ -14,12 +14,18 @@ add_executable(progetto_programmazione_definitivo main.cpp src/Note.cpp
         src/ImportantCollectionObserver.h
         src/ImportantCollectionObserver.cpp)
 
-# --- GoogleTest ---
+
+
+
+
 enable_testing()
 find_package(GTest REQUIRED)
+
+
 include_directories(${GTEST_INCLUDE_DIRS} ${PROJECT_SOURCE_DIR}/src)
 
 
+# Eseguibile che contiene tutti i test
 add_executable(runTests
         tests/test_note.cpp
         tests/test_collection.cpp
@@ -27,10 +33,13 @@ add_executable(runTests
         src/Note.cpp
         src/Collection.cpp
         src/ImportantCollection.cpp
-        src/ImportantCollectionObserver.cpp   # <--- aggiungi questo
+        src/ImportantCollectionObserver.cpp
 )
 
 
+
 target_link_libraries(runTests GTest::GTest GTest::Main pthread)
+
+
 
 add_test(NAME NoteTest COMMAND runTests)

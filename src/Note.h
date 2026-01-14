@@ -5,7 +5,7 @@
 
 class Note {
 
-    friend class Collection;
+    friend class Collection;  // per rendere i membri privati di Note accessibili a Collection.
 
 private:
     std::string title;

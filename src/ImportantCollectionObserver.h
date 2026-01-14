@@ -6,14 +6,22 @@
 #include "ImportantCollection.h"
 
 class ImportantCollectionObserver : public Observer {
+
 private:
-    ImportantCollection* importantCollection;  // collezione note importanti
-    Collection* observedCollection;           // collection osservata
+
+    ImportantCollection* importantCollection;  // punta alla collezione di note importanti da aggiornare automaticamente
+
+    Collection* observedCollection;           // punta alla Collection che l'Observer sta osservando
+
 
 public:
+
+
     ImportantCollectionObserver(ImportantCollection* ic, Collection* col);
 
     void update(Subject* subject) override;
+
+
 };
 
-#endif // IMPORTANTCOLLECTIONOBSERVER_H
+#endif

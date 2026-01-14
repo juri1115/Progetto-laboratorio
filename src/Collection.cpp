@@ -1,30 +1,62 @@
 #include "Collection.h"
-#include <algorithm>
 #include <iostream>
 
 Collection::Collection(const std::string& n) : name(n) {}
+
+
 
 const std::string& Collection::getName() const {
     return name;
 }
 
-void Collection::addNote(Note* n) {
+size_t Collection::getNoteCount() const {
+    return notes.size();
+}
+
+const std::vector<Note*>& Collection::getNotes() const {
+    return notes;
+}
+
+
+
+void Collection::addNote(Note* n) {                                 // notify cosi da poter aggiornare il vettore di note importanti, sia in aggiunto/rimozione
     notes.push_back(n);
-    std::cout << "Nota aggiunta a " << name
-              << ". Totale note: " << notes.size() << "\n";
+
+    std::cout << "Nota \"" << n->getTitle()
+              << "\" aggiunta alla collezione \"" << name << "\"\n";
+
+
     notify();
 }
 
 void Collection::removeNote(Note* n) {
-    notes.erase(std::remove(notes.begin(), notes.end(), n), notes.end());
-    std::cout << "Nota rimossa da " << name
-              << ". Totale note: " << notes.size() << "\n";
-    notify();
+    for (auto it = notes.begin(); it != notes.end(); ++it) {
+        if (*it == n) {
+
+            std::cout << "Nota \"" << n->getTitle()
+                      << "\" rimossa dalla collezione \"" << name << "\"\n";
+
+
+            notes.erase(it);
+            notify();
+            return;
+        }
+    }
 }
 
-size_t Collection::getNoteCount() const {
-    return notes.size();
+
+
+
+void Collection::setNoteImportant(Note* n, bool imp) {          // anche quando una nota diventa importante si notificano gli observer cosi da poter aggiornare il vettore di note importanti
+
+    if (n->isImportant() != imp) {
+
+        n->important = imp;
+        notify();
+    }
 }
+
+
 
 void Collection::printNotes() const {
     std::cout << "Collezione: " << name << "\n";
@@ -33,15 +65,5 @@ void Collection::printNotes() const {
     }
 }
 
-const std::vector<Note*>& Collection::getNotes() const {
-    return notes;
-}
 
-void Collection::setNoteImportant(Note* n, bool imp) {
 
-    if (n->isImportant() != imp) {
-
-        n->important = imp;
-        notify();
-    }
-}
