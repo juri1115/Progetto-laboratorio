@@ -33,9 +33,7 @@ bool Note::isLocked() const {
     return locked;
 }
 
-void Note::setImportant(bool imp) {
-    important = imp;
-}
+
 
 
 bool Note::isImportant() const {

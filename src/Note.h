@@ -4,6 +4,9 @@
 #include <string>
 
 class Note {
+
+    friend class Collection;
+
 private:
     std::string title;
     std::string text;
@@ -26,7 +29,7 @@ public:
     void unlock();
     bool isLocked() const;
 
-    void setImportant(bool imp);
+
     bool isImportant() const;
 };
 

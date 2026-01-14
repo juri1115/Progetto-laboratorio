@@ -22,6 +22,8 @@ public:
 
     const std::vector<Note*>& getNotes () const ;
 
+    void setNoteImportant(Note* n, bool imp);
+
 };
 
 #endif // COLLECTION_H

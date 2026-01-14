@@ -36,3 +36,12 @@ void Collection::printNotes() const {
 const std::vector<Note*>& Collection::getNotes() const {
     return notes;
 }
+
+void Collection::setNoteImportant(Note* n, bool imp) {
+
+    if (n->isImportant() != imp) {
+
+        n->important = imp;
+        notify();
+    }
+}

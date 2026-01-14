@@ -1,4 +1,7 @@
 # ninja log v6
+1	1114	1768320655195358825	CMakeFiles/progetto_programmazione_definitivo.dir/tests/test_note.cpp.o	3590b2f67dfb0a21
+2	98	1768321047492660331	progetto_programmazione_definitivo	20037b00d48b2d9b
+3	588	1768329078896626801	CMakeFiles/runTests.dir/src/ImportantCollectionObserver.cpp.o	c500c90be3345992
 2	1761	1768328216270436495	CMakeFiles/runTests.dir/tests/test_collection.cpp.o	80bcee5d91a579f5
 3	901	1768328216271436454	CMakeFiles/runTests.dir/src/Collection.cpp.o	666d79d4acd763a0
 1	327	1768320655195358825	CMakeFiles/progetto_programmazione_definitivo.dir/main.cpp.o	ce75a8cd5675b87f
@@ -7,12 +10,13 @@
 1	267	1768320655195358825	CMakeFiles/progetto_programmazione_definitivo.dir/src/Note.cpp.o	bbeb00af38f0643e
 2	511	1768328706114643065	CMakeFiles/runTests.dir/src/ImportantCollection.cpp.o	6b5683b47fe037e1
 2	1229	1768328706114643065	CMakeFiles/runTests.dir/tests/test_collection_observer.cpp.o	3107c9a8c794c0ca
-499	653	1768328348373483049	runTests	ad2673eebcd4d3e1
-1	32	1768328791238829319	build.ninja	395e6282a087c76c
-1	1114	1768320655195358825	CMakeFiles/progetto_programmazione_definitivo.dir/tests/test_note.cpp.o	3590b2f67dfb0a21
-2	98	1768321047492660331	progetto_programmazione_definitivo	20037b00d48b2d9b
-1	31	1768328791238829319	build.ninja	395e6282a087c76c
-2	580	1768328908532557429	CMakeFiles/runTests.dir/src/ImportantCollectionObserver.cpp.o	c500c90be3345992
-580	747	1768328909110546803	runTests	9b8c7cb26b971bd4
-3	588	1768329078896626801	CMakeFiles/runTests.dir/src/ImportantCollectionObserver.cpp.o	c500c90be3345992
 588	760	1768329079481617361	runTests	9b8c7cb26b971bd4
+1	31	1768385628046027636	build.ninja	395e6282a087c76c
+17	656	1768391173767841450	CMakeFiles/runTests.dir/src/Note.cpp.o	9727123d070a2bc
+18	884	1768391173768841457	CMakeFiles/runTests.dir/src/ImportantCollection.cpp.o	6b5683b47fe037e1
+18	919	1768391173768841457	CMakeFiles/runTests.dir/src/ImportantCollectionObserver.cpp.o	c500c90be3345992
+17	984	1768391173767841450	CMakeFiles/runTests.dir/src/Collection.cpp.o	666d79d4acd763a0
+17	1632	1768391173767841450	CMakeFiles/runTests.dir/tests/test_collection_observer.cpp.o	3107c9a8c794c0ca
+16	1649	1768391173766841444	CMakeFiles/runTests.dir/tests/test_collection.cpp.o	80bcee5d91a579f5
+15	1706	1768391173765841437	CMakeFiles/runTests.dir/tests/test_note.cpp.o	7cbdc4b6ffddc7a0
+1706	1850	1768391175456852421	runTests	9b8c7cb26b971bd4
