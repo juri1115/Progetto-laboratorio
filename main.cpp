@@ -65,7 +65,7 @@ int main() {
     important.printNotes();
     std::cout << "Totale note importanti: " << important.getNoteCount() << "\n";
 
-    // --- STAMPA FINALE NUMERO NOTE ---
+
     std::cout << "\nNumero note finale per collection:\n";
     std::cout << universita.getName() << ": " << universita.getNoteCount() << "\n";
     std::cout << lavoro.getName() << ": " << lavoro.getNoteCount() << "\n";
